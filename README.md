@@ -1,76 +1,18 @@
-<div align="center">
-
 # Kaustubh Upadhyaya
 
-**Data platform engineer building local-first automation, retrieval, and evaluation systems.**
+I'm a data platform engineer. I build data pipelines, retrieval systems and local automation.
 
-I turn messy local data into measured, inspectable pipelines.
+Bengaluru, India · Python, SQL, Apache Spark, Apache Airflow, AWS, Kubernetes · [LinkedIn](https://linkedin.com/in/kaustubhupadhyaya)
 
-</div>
+## Selected work
 
-## At a glance
+- [iceberg-lakehouse-lab](https://github.com/kaustubhupadhyaya/iceberg-lakehouse-lab): a nine-step lakehouse lab on one Windows laptop. It covers object storage, Iceberg tables, time travel, partition pruning and a second query engine. The same 400,000 trades written seven ways range from 9.06 MB down to 3.56 MB.
+- [news-analyser](https://github.com/kaustubhupadhyaya/news-analyser): reads finance news feeds, scores each article with Gemini and pushes at most one per run. An earlier version of it ran daily for 85 days in a row, June to September 2026.
+- [claude-subagent-router](https://github.com/kaustubhupadhyaya/claude-subagent-router): a local proxy for Claude Code. It routes subagent requests to other model providers and sends every other request to Anthropic unchanged.
+- [lecture-forge](https://github.com/kaustubhupadhyaya/lecture-forge): turns text into a narrated lecture video with slides, subtitles and chapters. A full offline run is checked in with its log and a 66-second 1080p video.
+- [nano-banana-facecard](https://github.com/kaustubhupadhyaya/nano-banana-facecard): identity-consistent photo generation through the Gemini web app, with FaceFusion restoration and ArcFace scoring. On its benchmark image, restoration raised the ArcFace score from 0.65 to 0.88.
+- [windows-reliability-toolkit](https://github.com/kaustubhupadhyaya/windows-reliability-toolkit): five small PowerShell, C# and AutoHotkey tools for Windows faults with no clean built-in fix, such as a wedged RTL9210 USB SSD bridge.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
-    <img height="165" src="./profile/stats-light.svg" alt="Kaustubh's GitHub stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
-    <img height="165" src="./profile/top-langs-light.svg" alt="Top languages">
-  </picture>
-</p>
+## Working with AI
 
-## What I build
-
-- **Data platforms:** lakehouse labs, ETL pipelines, SQL modeling, Airflow orchestration, and cloud-native data infrastructure.
-- **Agent tooling:** local automation, retrieval, evaluation, and orchestration systems that are safe to inspect and reproduce.
-- **Local-first systems:** privacy-preserving tools that run on a laptop, keep data local, and produce measurable results.
-
-## Featured work
-
-<p align="center">
-  <a href="https://github.com/kaustubhupadhyaya/nano-banana-facecard">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-nano-banana-facecard-dark.svg">
-      <img width="400" src="./profile/pin-nano-banana-facecard-light.svg" alt="nano-banana-facecard">
-    </picture>
-  </a>
-  <a href="https://github.com/kaustubhupadhyaya/alpha-round3-lab">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-alpha-round3-lab-dark.svg">
-      <img width="400" src="./profile/pin-alpha-round3-lab-light.svg" alt="alpha-round3-lab">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kaustubhupadhyaya/second-brain-toolkit">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-second-brain-toolkit-dark.svg">
-      <img width="400" src="./profile/pin-second-brain-toolkit-light.svg" alt="second-brain-toolkit">
-    </picture>
-  </a>
-  <a href="https://github.com/kaustubhupadhyaya/digital-profile-creator">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-digital-profile-creator-dark.svg">
-      <img width="400" src="./profile/pin-digital-profile-creator-light.svg" alt="digital-profile-creator">
-    </picture>
-  </a>
-</p>
-
-## Automation utilities
-
-Smaller tools that support a job search, kept separate from the work above.
-
-| Tool | What it does |
-|---|---|
-| [naukri-autoapply](https://github.com/kaustubhupadhyaya/naukri-autoapply) | Sanitized public copy of a Naukri.com Easy Apply automation bot |
-| [job-dashboard](https://github.com/kaustubhupadhyaya/job-dashboard) | Read-only local dashboard for job-application bots |
-| [instahyre-autoapply](https://github.com/kaustubhupadhyaya/instahyre-autoapply) | Instahyre-matched job applier with dry-run defaults |
-| [linkedin-autoapply-public](https://github.com/kaustubhupadhyaya/linkedin-autoapply-public) | Hardened LinkedIn auto-apply runner and supervisor |
-| [gulf-autoapply](https://github.com/kaustubhupadhyaya/gulf-autoapply) | Gulf and ATS job appliers with sample configs |
-
-<p align="center">
-  <sub>Stats and cards generated with <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a>, served by <a href="https://github.com/stats-organization/github-stats-extended">GitHub Stats Extended</a>.</sub>
-</p>
+I build with coding agents. I decide the design, review what they write and run it myself. My notes on doing that are in [agent-field-notes](https://github.com/kaustubhupadhyaya/agent-field-notes).
