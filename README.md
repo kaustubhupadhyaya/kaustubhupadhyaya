@@ -1,18 +1,12 @@
 # Kaustubh Upadhyaya
 
-I'm a data platform engineer. I build data pipelines, retrieval systems and local automation.
+I'm a data platform engineer in Bengaluru. I build data pipelines, retrieval systems and local automation, and I keep the run logs next to the code. The two figures below are drawn from files in those repos.
 
-Bengaluru, India · Python, SQL, Apache Spark, Apache Airflow, AWS, Kubernetes · [LinkedIn](https://linkedin.com/in/kaustubhupadhyaya)
+Python, SQL, Apache Spark, Apache Airflow, AWS, Kubernetes · [LinkedIn](https://linkedin.com/in/kaustubhupadhyaya)
 
-## Selected work
+<p align="center">
+<a href="https://github.com/kaustubhupadhyaya/iceberg-lakehouse-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaustubhupadhyaya/kaustubhupadhyaya/main/assets/lakehouse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaustubhupadhyaya/kaustubhupadhyaya/main/assets/lakehouse-light.svg"><img src="https://raw.githubusercontent.com/kaustubhupadhyaya/kaustubhupadhyaya/main/assets/lakehouse-light.svg" width="410" alt="Bar chart from the lakehouse lab run log. The same 400,000 trades written as Parquet seven ways. File size falls from 9.06 MB uncompressed to 3.57 MB with zstd-3 on rows sorted by symbol and time, and read time falls from 310 ms to 88 ms. The same codec on shuffled rows gives 5.35 MB and 804 ms."></picture></a>
+<a href="https://github.com/kaustubhupadhyaya/news-analyser"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaustubhupadhyaya/kaustubhupadhyaya/main/assets/run-history-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaustubhupadhyaya/kaustubhupadhyaya/main/assets/run-history-light.svg"><img src="https://raw.githubusercontent.com/kaustubhupadhyaya/kaustubhupadhyaya/main/assets/run-history-light.svg" width="410" alt="Timeline from the news pipeline run history. A scheduled run committed on 85 consecutive days, 21 June to 13 September 2026. 1,596 articles scored 70 or higher, 87 pushed, from 19 feeds. On 6 days there was no new article and the run still committed."></picture></a>
+</p>
 
-- [iceberg-lakehouse-lab](https://github.com/kaustubhupadhyaya/iceberg-lakehouse-lab): a nine-step lakehouse lab on one Windows laptop. It covers object storage, Iceberg tables, time travel, partition pruning and a second query engine. The same 400,000 trades written seven ways range from 9.06 MB down to 3.56 MB.
-- [news-analyser](https://github.com/kaustubhupadhyaya/news-analyser): reads finance news feeds, scores each article with Gemini and pushes at most one per run. An earlier version of it ran daily for 85 days in a row, June to September 2026 ([run history](https://github.com/kaustubhupadhyaya/news-analyser/commits/run-history)).
-- [claude-subagent-router](https://github.com/kaustubhupadhyaya/claude-subagent-router): a local proxy for Claude Code. It routes subagent requests to other model providers and sends every other request to Anthropic unchanged.
-- [lecture-forge](https://github.com/kaustubhupadhyaya/lecture-forge): turns text into a narrated lecture video with slides, subtitles and chapters. A full offline run is checked in with its log and a 66-second 1080p video.
-- [nano-banana-facecard](https://github.com/kaustubhupadhyaya/nano-banana-facecard): identity-consistent photo generation through the Gemini web app, with FaceFusion restoration and ArcFace scoring. On its benchmark image, restoration raised the ArcFace score from 0.65 to 0.88.
-- [windows-reliability-toolkit](https://github.com/kaustubhupadhyaya/windows-reliability-toolkit): five small PowerShell, C# and AutoHotkey tools for Windows faults with no clean built-in fix, such as a wedged RTL9210 USB SSD bridge.
-
-## Working with AI
-
-I build with coding agents. I decide the design, review what they write and run it myself. My notes on doing that are in [agent-field-notes](https://github.com/kaustubhupadhyaya/agent-field-notes).
+I build with coding agents. I decide the design, review what they write and run it myself. The lab's [run log](https://github.com/kaustubhupadhyaya/iceberg-lakehouse-lab/blob/main/docs/run-log.md) and the facecard [benchmark](https://github.com/kaustubhupadhyaya/nano-banana-facecard/blob/main/docs/benchmark.md) say what was measured and what was not. My notes on working this way are in [agent-field-notes](https://github.com/kaustubhupadhyaya/agent-field-notes).
